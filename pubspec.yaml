@@ -1,0 +1,14 @@
+name: staff_and_users
+version: 1.0.0
+environment:
+  sdk: ">=2.12.0 <3.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use when you're importing 'package:flutter/material.dart'.
+  cupertino_icons: ^1.0.2
+
+# For information regarding the generic Flutter project structure
+# and dependencies, see https://flutter.dev/docs/development/packages-and-plugins/using-packages
